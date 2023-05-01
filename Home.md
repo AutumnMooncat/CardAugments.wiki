@@ -1,9 +1,9 @@
-Welcome to the CardAugments wiki!
-
 Here you will find info on how to make your own modifiers and add them to Chimera Cards. 
 
 First, modifiers need to be [Created](https://github.com/MistressAlison/CardAugments/wiki/Creating-New-Modifiers).
 
 One created, they need to be [Registered](https://github.com/MistressAlison/CardAugments/wiki/Adding-Crossover-Content).
+
+Looking at the built in modifiers is a great way to see how certain things are done! Feel free to look over the [Design Document](https://docs.google.com/spreadsheets/d/1YQSdIWwuz58AAewKlssIDicFuD7JqUPMTMM1ykxAM2s/edit?usp=sharing) for the mod which lists every modifier, their upside, and downside. Modifiers listed as crossover can instead be found within their respective mods.
 
 
