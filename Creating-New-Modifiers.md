@@ -67,7 +67,7 @@ For example, a card which only spawns on Attacks that upgrade their damage and d
 ```
 
 ### Putting It All Together
-Here is an example of a Common modifier that increases the amount of damage it deals when upgraded by 3, but only if the card already upgrades damage and doesnt have Exhaust.
+Here is an example of a Common modifier that increases the amount of damage it deals when upgraded by 3, but only if the card already upgrades damage, doesnt have Exhaust, and hasnt been upgraded yet.
 
 ```java
 public class MyAugment extends AbstractAugment {
@@ -92,7 +92,7 @@ public class MyAugment extends AbstractAugment {
 
     @Override
     public boolean validCard(AbstractCard card) {
-        return card.type == AbstractCard.CardType.ATTACK && cardCheck(card, c -> upgradesDamage() && notExhaust(c));
+        return !card.upgraded && card.type == AbstractCard.CardType.ATTACK && cardCheck(card, c -> upgradesDamage() && notExhaust(c));
     }
 
     @Override
