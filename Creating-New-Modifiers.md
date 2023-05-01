@@ -58,6 +58,54 @@ Augments have many helper functions you can use if you want to filter what can i
 ```java
 public static boolean cardCheck(AbstractCard card, Predicate<AbstractCard> p)
 ```
+Some premade helper functions are as follows:
+```java
+//Checks if the character is an orb user or has prismatic shard
+public static boolean allowOrbMods()
+//Checks if the player has any curse in the master deck
+public static boolean hasACurse() 
+//Check any given player state, such as being a certain character, having a certain relic, being under certain HP, etc.
+public static boolean characterCheck(Predicate<AbstractPlayer> p)
+//Is not a Curse or Status
+public static boolean isNormalCard(AbstractCard card)
+//Doesnt Exhaust, Purge, or use Exhaustive
+public static boolean doesntExhaust(AbstractCard card
+```
+
+There are also helper functions designed to use with cardCheck, as they check the state of all possible upgrades as well
+```java
+//True if the card upgrades the variable
+public static boolean upgradesDamage()
+public static boolean upgradesBlock()
+public static boolean upgradesMagic()
+
+//True if the card or any upgrade has at least the specified amount
+public static boolean reachesDamage(int amount)
+public static boolean reachesBlock(int amount) 
+public static boolean reachesMagic(int amount) 
+
+//True if the state doesnt change when upgraded
+public static boolean doesntUpgradeCost()
+public static boolean doesntUpgradeExhaust() 
+public static boolean doesntUpgradeEthereal()
+public static boolean doesntUpgradeInnate()
+public static boolean doesntUpgradeRetain()
+public static boolean doesntUpgradeReshuffle()
+public static boolean doesntUpgradeTargeting()
+
+//True if the card never has the effect, even if upgraded
+public static boolean notExhaust(AbstractCard card)
+public static boolean notEthereal(AbstractCard card) 
+public static boolean notInnate(AbstractCard card) 
+public static boolean notRetain(AbstractCard card)
+public static boolean notReshuffle(AbstractCard card)
+
+//True if the card uses magicNumber
+public static boolean usesMagic(AbstractCard card)
+
+//True if the card uses magicNumber and also doesnt lower on upgrade it like Berserk
+public static boolean doesntDowngradeMagic()
+```
 For example, a card which only spawns on Attacks that upgrade their damage and do not Exhaust would use:
 ```java
     @Override
