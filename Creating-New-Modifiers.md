@@ -5,7 +5,7 @@ Your modifier _must_ provide an override for `getModRarity`, `validCard`, and `m
 
 Your modifier _should always_ override `identifier`, for testing if your modifier happens to be on a card. 
 
-Your modifier _should_ override `getPrefix` **and** `getSuffix`, even if it only uses one, translations might change the wording around!
+Your modifier _should_ override `getPrefix` **and** `getSuffix`, even if it only uses one, translations might change the wording around! Changing the card name allows people to know at a glance what modifier they rolled.
 
 Common, Uncommon, and Rare modifiers will spawn in pools. Special modifiers will not.
 
