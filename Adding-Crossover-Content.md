@@ -44,7 +44,7 @@ public class AugmentHelper {
 
         //Can add modifiers manually
         CardAugmentsMod.registerAugment(new AimedMod(), M10RobotMod.getModID());
-        CardAugmentsMod.registerAugment(new BombMod()), M10RobotMod.getModID());
+        CardAugmentsMod.registerAugment(new BombMod(), M10RobotMod.getModID());
         // etc...
 
         //Or use an autoadd
