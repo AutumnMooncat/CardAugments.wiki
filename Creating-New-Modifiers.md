@@ -62,12 +62,16 @@ Some premade helper functions are as follows:
 ```java
 //Checks if the character is an orb user or has prismatic shard
 public static boolean allowOrbMods()
+
 //Checks if the player has any curse in the master deck
 public static boolean hasACurse() 
+
 //Check any given player state, such as being a certain character, having a certain relic, being under certain HP, etc.
 public static boolean characterCheck(Predicate<AbstractPlayer> p)
+
 //Is not a Curse or Status
 public static boolean isNormalCard(AbstractCard card)
+
 //Doesnt Exhaust, Purge, or use Exhaustive
 public static boolean doesntExhaust(AbstractCard card
 ```
@@ -100,12 +104,34 @@ public static boolean notInnate(AbstractCard card)
 public static boolean notRetain(AbstractCard card)
 public static boolean notReshuffle(AbstractCard card)
 
+//True if the card always targets an enemy
+public static boolean usesEnemyTargeting()
+
+//True if you can change the card target to the specified type without causing issues
+public static boolean canOverrideTargeting(AbstractCard card, AbstractCard.CardTarget desiredType)
+
 //True if the card uses magicNumber
 public static boolean usesMagic(AbstractCard card)
 
 //True if the card uses magicNumber and also doesnt lower on upgrade it like Berserk
 public static boolean doesntDowngradeMagic()
 ```
+
+Finally, there are some helper functions to let you perform basic introspection on what the card does
+```java
+//True if the card doesnt implement any interfaces
+public static boolean noInterfaces(AbstractCard card)
+
+//True if the card doesnt override the specified method
+public static boolean doesntOverride(AbstractCard card, String method, Class<?>... paramtypez)
+
+//True if the card adds the specified action to the queue
+public static boolean usesAction(AbstractCard card, Class<? extends AbstractGameAction> clazz)
+
+//True if the card creates a new object of the specified class
+public static boolean usesClass(AbstractCard card, final Class<?> clazz)
+```
+
 For example, a card which only spawns on Attacks that upgrade their damage and do not Exhaust would use:
 ```java
     @Override
