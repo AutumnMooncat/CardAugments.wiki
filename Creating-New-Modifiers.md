@@ -145,6 +145,7 @@ Here is an example of a Common modifier that increases the amount of damage it d
 
 ```java
 public class MyAugment extends AbstractAugment {
+    //The ID should be prefixed with your modID.
     public static final String ID = MyMod.makeID(MyAugment.class.getSimpleName());
     //You can store the text in whatever format, this example uses UIStrings
     public static final String[] TEXT = CardCrawlGame.languagePack.getUIString(ID).TEXT;
