@@ -21,7 +21,7 @@ CardAugmentsMod.registerMod(String modID, String modName);
 
 The modID will be used by modifiers to know they belong to your config.
 
-The modName will be used to create a config for your mod. Passing "My Mod" will have the config say "Enable My Mod Crossover Content"
+The modName will be used to create a config for your mod. This could be "Enable My Mod Crossover Content" for example.
 
 To then add your modifiers, they need to be registered as well. This can be done one by one, or you can use an AutoAdd for it if you prefer.
 
